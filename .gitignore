@@ -1,0 +1,16 @@
+.next/
+node_modules/
+out/
+dist/
+build/
+
+.env
+.env.local
+.env.*.local
+
+*.log
+dev-server.log
+dev-server.err.log
+
+.DS_Store
+Thumbs.db
